@@ -1,0 +1,4 @@
+4 number(s): 1 ok, 3 error(s)
+row 2: 99IT9876AB88901200: bad-check (expected 9)
+row 3: 26XX12345678901234: unknown-country
+row 4: 99IT9876AB8890120: bad-length
