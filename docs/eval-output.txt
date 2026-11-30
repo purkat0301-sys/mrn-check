@@ -1,0 +1,3 @@
+144 generated MRNs: make and check agree; a flipped check digit is rejected
+published example 99IT9876AB88901209: ok
+remainders seen in this run: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
